@@ -24,10 +24,23 @@ const testimonials = [
   },
   {
     image: '/femi.jpg',
-    text: 'I have been greatly blessed by the School of Discipleship at Global Harvest Island Church.',
+    text: 'My experience at the School of Discipleship of Global Harvest Church was a defining season in my walk with God. The training was highly structured, disciplined, and progressive -much like an academic journey—yet deeply spiritual and transformational.',
     name: 'Oluwafemi Amida',
     title: 'Current Student',
   },
+   {
+    image: '/hannah.jpeg',
+    text: 'The School of Discipleship was a deeply enriching experience for me. Although this wasn’t my first time attending discipleship classes, this school taught me something very important: consistency in my walk with God, in discipline, and in showing up intentionally.',
+    name: 'Hannah Ogunsina',
+    title: 'Current Student',
+  },
+   {
+    image: '/annie.jpeg',
+    text: 'The School of Discipleship was a life-changing experience for me. It helped me reconnect with my Bible and understand the Word of God in a deeper and more practical way.',
+    name: 'Annie Tom',
+    title: 'Current Student',
+  },
+
 ];
 
 const TestimonialCarousel = () => {
