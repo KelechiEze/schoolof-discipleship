@@ -40,7 +40,6 @@ const testimonials = [
     name: 'Annie Tom',
     title: 'Current Student',
   },
-
 ];
 
 const TestimonialCarousel = () => {
